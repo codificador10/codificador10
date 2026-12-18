@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-labelledby="title desc">
+  <title id="title">ayush</title>
+  <desc id="desc">Attention. Time.</desc>
+  <rect width="960" height="210" rx="8" fill="#f6f6ef"/>
+  <rect width="960" height="10" rx="5" fill="#ff6600"/>
+  <text x="54" y="111" fill="#111111" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">ayush</text>
+  <text x="57" y="154" fill="#686860" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="1.1">ATTENTION</text>
+  <circle cx="183" cy="148" r="3" fill="#ff6600"/>
+  <text x="201" y="154" fill="#686860" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="1.1">TIME</text>
+  <path d="M54 178H906" stroke="#d8d8ce" stroke-width="1"/>
+  <circle cx="906" cy="178" r="4" fill="#ff6600"/>
+</svg>
