@@ -15,7 +15,7 @@
 <tr>
 <td width="100%" valign="top">
 
-### 🟠 Attention
+### attention
 
 [What should we maximize for in our 20s?](https://ayushraj.co.in/blog/what-should-we-maximize-for-in-our-20s.html)
 
@@ -23,4 +23,4 @@
 </tr>
 </table>
 
-**Engineering at Uber.**
+**platform engineering at Uber.**
