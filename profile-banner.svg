@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
   <title id="title">ayush</title>
-  <desc id="desc">Attention.</desc>
-  <rect width="960" height="210" rx="8" fill="#f6f6ef"/>
-  <rect width="960" height="10" rx="5" fill="#ff6600"/>
-  <text x="54" y="111" fill="#111111" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">ayush</text>
-  <text x="57" y="154" fill="#686860" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="1.1">ATTENTION</text>
-  <path d="M54 178H906" stroke="#d8d8ce" stroke-width="1"/>
-  <circle cx="906" cy="178" r="4" fill="#ff6600"/>
+  <desc id="desc">Software engineer and commercial programmer. Attention.</desc>
+  <rect width="960" height="250" rx="8" fill="#f1f1ed"/>
+  <rect width="12" height="250" rx="6" fill="#343a40"/>
+  <text x="58" y="103" fill="#252a2e" font-family="Verdana, Geneva, sans-serif" font-size="54" font-weight="700" letter-spacing="-2">ayush</text>
+  <text x="61" y="144" fill="#5d6266" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="0.8">SOFTWARE ENGINEER</text>
+  <circle cx="285" cy="138" r="3" fill="#cf5b35"/>
+  <text x="302" y="144" fill="#5d6266" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="0.8">COMMERCIAL PROGRAMMER</text>
+  <path d="M61 177H902" stroke="#c8cbc8" stroke-width="1"/>
+  <text x="61" y="213" fill="#cf5b35" font-family="Verdana, Geneva, sans-serif" font-size="13" font-weight="700" letter-spacing="2">ATTENTION</text>
+  <path d="M61 229H150" stroke="#cf5b35" stroke-width="3"/>
+  <circle cx="902" cy="177" r="4" fill="#cf5b35"/>
 </svg>
