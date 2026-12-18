@@ -19,5 +19,3 @@
 ## Time
 
 [![GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=codificador10&bg_color=ffffff&color=555555&line=5b7c99&point=5b7c99&area=true&hide_border=true&custom_title=)](https://github.com/codificador10)
-
-</div>
