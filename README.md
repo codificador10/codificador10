@@ -1,27 +1,39 @@
 <div align="center">
 
-# Ayush
+# ayush
 
-**Building thoughtful software, one useful detail at a time.**
+*Software engineer. Curious by default.*
 
-India · Software · Open source
+[website](https://ayushraj.co.in)　·　[work](https://ayushraj.co.in/work.html)　·　[blog](https://ayushraj.co.in/blog/)　·　[linkedin](https://linkedin.com/in/ayushraj10)　·　[email](mailto:iamayushraj10@gmail.com)
 
 </div>
 
----
+<br>
 
-## Featured work
+> I like solving problems, building useful things, and going deep on whatever catches my attention.
+
+<br>
+
+## A project I care about
 
 ### Hinglish Flow
 
-**Speak naturally. Get Roman-script Hinglish.**
+**Dictation that understands the way I speak.**
 
-A private, on-device dictation app for macOS, built around speech that moves between Hindi and English. Audio stays on your Mac; the transcript goes wherever you’re writing.
+A small, on-device experiment in Hindi–English speech recognition—built for natural Hinglish, written in Roman letters. Private repo for now.
 
-[Explore the project →](https://github.com/codificador10/hinglish-flow)
+[Read the project notes on my site →](https://ayushraj.co.in/work.html)
 
----
+<br>
 
-## Elsewhere
+## A recent thought
 
-[GitHub](https://github.com/codificador10) · [X](https://x.com/ayushraj1010)
+[What should we maximize for in our 20s?](https://ayushraj.co.in/blog/what-should-we-maximize-for-in-our-20s.html) · 2026
+
+<br>
+
+<div align="center">
+
+[ayushraj.co.in](https://ayushraj.co.in)
+
+</div>
