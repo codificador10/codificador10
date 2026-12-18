@@ -9,9 +9,8 @@
 
 <br><br>
 
-## What I do
 
-**Engineering at Uber.** I’m also a **commercial programmer**—I enjoy turning real-world needs into software people can use.
+**Engineering at Uber.** 
 
 <br>
 
